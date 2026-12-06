@@ -1,0 +1,346 @@
+==============================================================================================
+REVERSE ACAPELLA — SOUND-BY-SOUND TEXT TRANSCRIPTION
+==============================================================================================
+Source      : war_drums_collection_sampler.mp3 (AUDIO)
+Path        : F:\Code\HamzaLabs\Movie\02_Audio_Assets\01_War_Drums\war_drums_collection_sampler.mp3
+Duration    : 26.83s  |  Input SR: 48000 Hz (2ch, mp3)
+Loudness    : Peak -0.9 dBFS  |  RMS -20.0 dBFS  |  Events: 108
+Band Energy : sub_impact=69.8%  drum_body=21.9%  mid_voice_wood=5.1%  metal_presence=2.6%  air_friction=0.7%
+----------------------------------------------------------------------------------------------
+TIMELINE (overlapping layers are listed separately at their exact onset times)
+----------------------------------------------------------------------------------------------
+[00:03.31 - 00:04.01] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -1.8 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 59 Hz with 58ms attack and 0.54s boom tail (center, wide stereo, -1.8 dBFS)
+                     [Sub-band dominant (59Hz), fast 58ms attack, crest 9.5dB]
+[00:03.31 - 00:03.66] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -3.4 dBFS | C (wide) | conf 0.75
+                  -> Percussive low-mid chest impact at 133 Hz (15ms attack, 276ms decay, center, wide stereo, -3.4 dBFS)
+                     [Drum-body transient (133Hz), percussive=0.04, crest=13.9dB]
+[00:03.66 - 00:04.16] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -12.6 dBFS | C (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 129 Hz (24ms attack, 473ms decay, center, wide stereo, -12.6 dBFS)
+                     [Drum-body transient (129Hz), percussive=0.02, crest=13.5dB]
+[00:04.01 - 00:04.38] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -8.9 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 62 Hz with 43ms attack and 0.02s boom tail (center, wide stereo, -8.9 dBFS)
+                     [Sub-band dominant (62Hz), fast 43ms attack, crest 8.5dB]
+[00:04.15 - 00:04.68] [IMPACT ] "DOOOM" | Deep War Drum / Sub Boom | -21.3 dBFS | R->L (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 117 Hz (15ms attack, 439ms decay, panning R->L, wide stereo, -21.3 dBFS)
+                     [Drum-body transient (117Hz), percussive=0.00, crest=11.9dB]
+[00:04.39 - 00:04.70] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -13.2 dBFS | R->L (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 58 Hz with 81ms attack and 0.23s boom tail (panning R->L, wide stereo, -13.2 dBFS)
+                     [Sub-band dominant (58Hz), fast 81ms attack, crest 8.2dB]
+[00:04.69 - 00:04.93] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -14.6 dBFS | L->R (wide) | conf 0.89
+                  -> Heavy sub-bass impact centered at 58 Hz with 25ms attack and 0.19s boom tail (panning L->R, wide stereo, -14.6 dBFS)
+                     [Sub-band dominant (58Hz), fast 25ms attack, crest 9.2dB]
+[00:04.91 - 00:05.24] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -19.2 dBFS | C (wide) | conf 0.87
+                  -> Heavy sub-bass impact centered at 65 Hz with 58ms attack and 0.26s boom tail (center, wide stereo, -19.2 dBFS)
+                     [Sub-band dominant (65Hz), fast 58ms attack, crest 8.9dB]
+[00:05.01 - 00:05.30] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.3 dBFS | R->L (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 115 Hz (78ms attack, 86ms decay, panning R->L, wide stereo, -26.3 dBFS)
+                     [Drum-body transient (115Hz), percussive=0.01, crest=7.6dB]
+[00:05.23 - 00:05.95] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -15.4 dBFS | L->R (wide) | conf 0.87
+                  -> Heavy sub-bass impact centered at 63 Hz with 34ms attack and 0.66s boom tail (panning L->R, wide stereo, -15.4 dBFS)
+                     [Sub-band dominant (63Hz), fast 34ms attack, crest 13.4dB]
+[00:05.31 - 00:05.47] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -27.8 dBFS | C (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 114 Hz (33ms attack, 105ms decay, center, wide stereo, -27.8 dBFS)
+                     [Drum-body transient (114Hz), percussive=0.01, crest=8.9dB]
+[00:05.42 - 00:05.50] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -23.6 dBFS | R->L (wide) | conf 0.98
+                  -> Abrupt -17.0 dB loudness vacuum dropping to -31.6 dBFS for 0.09s (panning R->L, wide stereo)
+                     [Sudden envelope drop of 17.0 dB within <=250ms into quiet pocket]
+[00:05.46 - 00:05.63] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -34.4 dBFS | C (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 112 Hz (74ms attack, 54ms decay, center, wide stereo, -34.4 dBFS)
+                     [Drum-body transient (112Hz), percussive=0.00, crest=5.6dB]
+[00:05.64 - 00:05.79] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -33.0 dBFS | L (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 128 Hz (24ms attack, 24ms decay, left, wide stereo, -33.0 dBFS)
+                     [Drum-body transient (128Hz), percussive=0.01, crest=7.9dB]
+[00:05.80 - 00:05.92] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -33.9 dBFS | R->L (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 109 Hz (39ms attack, 71ms decay, panning R->L, wide stereo, -33.9 dBFS)
+                     [Drum-body transient (109Hz), percussive=0.00, crest=7.1dB]
+[00:05.91 - 00:06.37] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -33.8 dBFS | R->L (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 124 Hz (14ms attack, 384ms decay, panning R->L, wide stereo, -33.8 dBFS)
+                     [Drum-body transient (124Hz), percussive=0.02, crest=12.8dB]
+[00:06.34 - 00:06.70] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -49.3 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -85.9 dB loudness vacuum dropping to -69.2 dBFS for 0.36s (center, wide stereo)
+                     [Sudden envelope drop of 85.9 dB within <=250ms into quiet pocket]
+[00:07.00 - 00:07.47] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -38.2 dBFS | C (mono) | conf 0.98
+                  -> Abrupt -33.2 dB loudness vacuum dropping to -52.7 dBFS for 0.47s (center, focused mono)
+                     [Sudden envelope drop of 33.2 dB within <=250ms into quiet pocket]
+[00:07.45 - 00:07.64] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -10.8 dBFS | C (mono) | conf 0.84
+                  -> Heavy sub-bass impact centered at 77 Hz with 22ms attack and 0.13s boom tail (center, focused mono, -10.8 dBFS)
+                     [Sub-band dominant (77Hz), fast 22ms attack, crest 6.9dB]
+[00:07.65 - 00:08.13] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -17.9 dBFS | C (mono) | conf 0.84
+                  -> Heavy sub-bass impact centered at 74 Hz with 3ms attack and 0.48s boom tail (center, focused mono, -17.9 dBFS)
+                     [Sub-band dominant (74Hz), fast 3ms attack, crest 10.5dB]
+[00:07.70 - 00:08.61] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -19.3 dBFS | C (mono) | conf 0.98
+                  -> Abrupt -49.0 dB loudness vacuum dropping to -33.0 dBFS for 0.91s (center, focused mono)
+                     [Sudden envelope drop of 49.0 dB within <=250ms into quiet pocket]
+[00:08.58 - 00:09.11] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -3.7 dBFS | C (mono) | conf 0.84
+                  -> Heavy sub-bass impact centered at 76 Hz with 21ms attack and 0.47s boom tail (center, focused mono, -3.7 dBFS)
+                     [Sub-band dominant (76Hz), fast 21ms attack, crest 8.7dB]
+[00:08.58 - 00:08.97] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -6.2 dBFS | C (mono) | conf 0.74
+                  -> Percussive low-mid chest impact at 144 Hz (14ms attack, 347ms decay, center, focused mono, -6.2 dBFS)
+                     [Drum-body transient (144Hz), percussive=0.02, crest=15.5dB]
+[00:08.58 - 00:08.80] [SWOOSH ] "WHOOOOM-shhh" | Deep Cinema Bass Whoosh | -1.3 dBFS | C (mono) | conf 0.74
+                  -> Aerodynamic rush peaking at 365 Hz (9ms swell, 0.22s, center, focused mono, -1.3 dBFS)
+                     [Swell attack 9ms, centroid 365Hz (falling), pan=static]
+[00:08.86 - 00:10.63] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -4.3 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -113.7 dB loudness vacuum dropping to -24.5 dBFS for 1.77s (center, wide stereo)
+                     [Sudden envelope drop of 113.7 dB within <=250ms into quiet pocket]
+[00:10.08 - 00:10.54] [SWOOSH ] "whuuu-SHHHH!" | Cinematic Riser / Tension Swell | -10.2 dBFS | C (wide) | conf 0.84
+                  -> Rising tension swell sweeping up toward 4716 Hz over 0.46s (center, wide stereo, peak -10.2 dBFS)
+                     [Gradual 362ms rise with rising centroid trajectory]
+[00:10.12 - 00:10.43] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -20.0 dBFS | C (wide) | conf 0.80
+                  -> Percussive low-mid chest impact at 168 Hz (25ms attack, 137ms decay, center, wide stereo, -20.0 dBFS)
+                     [Drum-body transient (168Hz), percussive=0.32, crest=10.2dB]
+[00:10.43 - 00:10.55] [IMPACT ] "BAM!" | Punchy Drum / Heavy Thud | -18.6 dBFS | C (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 177 Hz (13ms attack, 30ms decay, center, wide stereo, -18.6 dBFS)
+                     [Drum-body transient (177Hz), percussive=0.27, crest=9.4dB]
+[00:10.55 - 00:10.87] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -8.4 dBFS | C (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 173 Hz (18ms attack, 230ms decay, center, wide stereo, -8.4 dBFS)
+                     [Drum-body transient (173Hz), percussive=0.27, crest=12.0dB]
+[00:10.55 - 00:11.06] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -10.0 dBFS | C (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1054 Hz (0.51s, center, wide stereo, -10.0 dBFS)
+                     [Mid-band textured friction (centroid 1054Hz, flatness 0.74)]
+[00:10.65 - 00:11.70] [TEXTURE] "whoooosh-hummm" | Wind / Atmospheric Drone | -3.0 dBFS | C (wide) | conf 0.79
+                  -> Sweeping atmospheric wind / airflow bed around 4312 Hz (1.06s, center, wide stereo, -18.2 dBFS)
+                     [Sustained mid-low atmospheric airflow (centroid 4312Hz, flatness 0.03)]
+[00:10.67 - 00:11.07] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -8.3 dBFS | C (wide) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.98 kHz (38ms attack, 366ms decay, center, wide stereo, -8.3 dBFS)
+                     [Short presence transient at 3976Hz, crest 16.8dB]
+[00:10.86 - 00:11.06] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -18.6 dBFS | C (wide) | conf 0.77
+                  -> Percussive low-mid chest impact at 165 Hz (39ms attack, 145ms decay, center, wide stereo, -18.6 dBFS)
+                     [Drum-body transient (165Hz), percussive=0.19, crest=8.6dB]
+[00:10.94 - 00:11.08] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -15.6 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -17.6 dB loudness vacuum dropping to -28.4 dBFS for 0.14s (center, wide stereo)
+                     [Sudden envelope drop of 17.6 dB within <=250ms into quiet pocket]
+[00:11.02 - 00:11.27] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -6.9 dBFS | L (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 4174 Hz (8ms swell, 0.26s, left, wide stereo, -6.9 dBFS)
+                     [Swell attack 8ms, centroid 4174Hz (rising), pan=static]
+[00:11.06 - 00:11.30] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -11.5 dBFS | L->R (wide) | conf 0.83
+                  -> Percussive low-mid chest impact at 171 Hz (15ms attack, 191ms decay, panning L->R, wide stereo, -11.5 dBFS)
+                     [Drum-body transient (171Hz), percussive=0.47, crest=12.0dB]
+[00:11.06 - 00:11.33] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -11.9 dBFS | L->R (wide) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 4.03 kHz (22ms attack, 187ms decay, panning L->R, wide stereo, -11.9 dBFS)
+                     [Short presence transient at 4032Hz, crest 15.9dB]
+[00:11.06 - 00:11.31] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -9.6 dBFS | L->R (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1066 Hz (0.25s, panning L->R, wide stereo, -9.6 dBFS)
+                     [Mid-band textured friction (centroid 1066Hz, flatness 0.72)]
+[00:11.22 - 00:11.32] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -16.8 dBFS | C (wide) | conf 0.96
+                  -> Abrupt -14.6 dB loudness vacuum dropping to -28.8 dBFS for 0.10s (center, wide stereo)
+                     [Sudden envelope drop of 14.6 dB within <=250ms into quiet pocket]
+[00:11.26 - 00:11.87] [SWOOSH ] "FWWOOOOSH" | Air Whoosh / Blade Swoosh | -4.0 dBFS | C (wide) | conf 0.74
+                  -> Aerodynamic rush peaking at 4357 Hz (193ms swell, 0.61s, center, wide stereo, -4.0 dBFS)
+                     [Swell attack 193ms, centroid 4357Hz (steady), pan=static]
+[00:11.30 - 00:11.88] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -8.7 dBFS | C (wide) | conf 0.80
+                  -> Percussive low-mid chest impact at 172 Hz (25ms attack, 357ms decay, center, wide stereo, -8.7 dBFS)
+                     [Drum-body transient (172Hz), percussive=0.31, crest=13.9dB]
+[00:11.31 - 00:12.04] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -10.7 dBFS | C (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1026 Hz (0.74s, center, wide stereo, -10.7 dBFS)
+                     [Mid-band textured friction (centroid 1026Hz, flatness 0.71)]
+[00:11.71 - 00:12.48] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -13.8 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -25.2 dB loudness vacuum dropping to -31.3 dBFS for 0.77s (center, wide stereo)
+                     [Sudden envelope drop of 25.2 dB within <=250ms into quiet pocket]
+[00:11.99 - 00:12.23] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -16.6 dBFS | C (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 4056 Hz (8ms swell, 0.25s, center, wide stereo, -16.6 dBFS)
+                     [Swell attack 8ms, centroid 4056Hz (arch), pan=static]
+[00:12.03 - 00:12.46] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.3 dBFS | C (wide) | conf 0.80
+                  -> Percussive low-mid chest impact at 174 Hz (7ms attack, 394ms decay, center, wide stereo, -26.3 dBFS)
+                     [Drum-body transient (174Hz), percussive=0.33, crest=12.5dB]
+[00:12.03 - 00:12.26] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -22.7 dBFS | C (wide) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.95 kHz (22ms attack, 180ms decay, center, wide stereo, -22.7 dBFS)
+                     [Short presence transient at 3953Hz, crest 15.2dB]
+[00:12.04 - 00:12.47] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -23.5 dBFS | C (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1087 Hz (0.43s, center, wide stereo, -23.5 dBFS)
+                     [Mid-band textured friction (centroid 1087Hz, flatness 0.71)]
+[00:12.29 - 00:12.69] [SWOOSH ] "whuuu-SHHHH!" | Cinematic Riser / Tension Swell | -3.9 dBFS | C (wide) | conf 0.72
+                  -> Rising tension swell sweeping up toward 4332 Hz over 0.41s (center, wide stereo, peak -3.9 dBFS)
+                     [Gradual 9ms rise with steady centroid trajectory]
+[00:12.46 - 00:12.70] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -10.7 dBFS | C (wide) | conf 0.80
+                  -> Percussive low-mid chest impact at 168 Hz (66ms attack, 147ms decay, center, wide stereo, -10.7 dBFS)
+                     [Drum-body transient (168Hz), percussive=0.33, crest=10.8dB]
+[00:12.46 - 00:12.70] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -9.2 dBFS | C (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1016 Hz (0.25s, center, wide stereo, -9.2 dBFS)
+                     [Mid-band textured friction (centroid 1016Hz, flatness 0.73)]
+[00:12.49 - 00:13.01] [TEXTURE] "whoooosh-hummm" | Wind / Atmospheric Drone | -3.9 dBFS | C (wide) | conf 0.79
+                  -> Sweeping atmospheric wind / airflow bed around 4168 Hz (0.52s, center, wide stereo, -18.2 dBFS)
+                     [Sustained mid-low atmospheric airflow (centroid 4168Hz, flatness 0.03)]
+[00:12.68 - 00:12.94] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -10.7 dBFS | L (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 170 Hz (16ms attack, 187ms decay, left, wide stereo, -10.7 dBFS)
+                     [Drum-body transient (170Hz), percussive=0.29, crest=13.0dB]
+[00:12.70 - 00:12.95] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -11.5 dBFS | L (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1061 Hz (0.25s, left, wide stereo, -11.5 dBFS)
+                     [Mid-band textured friction (centroid 1061Hz, flatness 0.71)]
+[00:12.71 - 00:12.96] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -13.0 dBFS | L (wide) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 4.04 kHz (41ms attack, 198ms decay, left, wide stereo, -13.0 dBFS)
+                     [Short presence transient at 4036Hz, crest 15.0dB]
+[00:12.94 - 00:13.09] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -11.9 dBFS | L->R (wide) | conf 0.85
+                  -> Percussive low-mid chest impact at 174 Hz (24ms attack, 102ms decay, panning L->R, wide stereo, -11.9 dBFS)
+                     [Drum-body transient (174Hz), percussive=0.59, crest=10.6dB]
+[00:12.94 - 00:13.09] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -12.8 dBFS | L->R (wide) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 4.10 kHz (33ms attack, 91ms decay, panning L->R, wide stereo, -12.8 dBFS)
+                     [Short presence transient at 4103Hz, crest 14.9dB]
+[00:12.94 - 00:13.09] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -8.8 dBFS | L->R (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1046 Hz (0.15s, panning L->R, wide stereo, -8.8 dBFS)
+                     [Mid-band textured friction (centroid 1046Hz, flatness 0.64)]
+[00:13.06 - 00:13.41] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -18.1 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -104.4 dB loudness vacuum dropping to -44.9 dBFS for 0.35s (center, wide stereo)
+                     [Sudden envelope drop of 104.4 dB within <=250ms into quiet pocket]
+[00:13.35 - 00:13.90] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -9.2 dBFS | C (wide) | conf 0.87
+                  -> Heavy sub-bass impact centered at 63 Hz with 42ms attack and 0.38s boom tail (center, wide stereo, -9.2 dBFS)
+                     [Sub-band dominant (63Hz), fast 42ms attack, crest 12.3dB]
+[00:13.35 - 00:13.74] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -10.2 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 154 Hz (27ms attack, 280ms decay, center, wide stereo, -10.2 dBFS)
+                     [Drum-body transient (154Hz), percussive=0.22, crest=13.3dB]
+[00:13.40 - 00:13.71] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -4.7 dBFS | C (wide) | conf 0.74
+                  -> Aerodynamic rush peaking at 993 Hz (27ms swell, 0.31s, center, wide stereo, -4.7 dBFS)
+                     [Swell attack 27ms, centroid 993Hz (falling), pan=static]
+[00:13.44 - 00:16.37] [TEXTURE] "crackle-pop" | Crackling Fire / Embers | -1.7 dBFS | C (wide) | conf 0.92
+                  -> Warm hearth/fire bed with crisp high-band ember crackles (centroid 1298 Hz, crackle index 1.00, 2.93s, center, wide stereo, -16.2 dBFS)
+                     [Sustained low-mid warmth + impulsive high crackles (crackle_index=1.00)]
+[00:13.73 - 00:13.94] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -18.4 dBFS | C (wide) | conf 0.75
+                  -> Percussive low-mid chest impact at 141 Hz (17ms attack, 179ms decay, center, wide stereo, -18.4 dBFS)
+                     [Drum-body transient (141Hz), percussive=0.07, crest=12.2dB]
+[00:13.89 - 00:14.11] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -8.8 dBFS | C (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 1016 Hz (20ms swell, 0.22s, center, wide stereo, -8.8 dBFS)
+                     [Swell attack 20ms, centroid 1016Hz (arch), pan=static]
+[00:13.90 - 00:14.27] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -16.7 dBFS | C (wide) | conf 0.87
+                  -> Heavy sub-bass impact centered at 66 Hz with 89ms attack and 0.28s boom tail (center, wide stereo, -16.7 dBFS)
+                     [Sub-band dominant (66Hz), fast 89ms attack, crest 9.5dB]
+[00:13.94 - 00:14.14] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -14.0 dBFS | C (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 151 Hz (23ms attack, 165ms decay, center, wide stereo, -14.0 dBFS)
+                     [Drum-body transient (151Hz), percussive=0.30, crest=11.5dB]
+[00:14.14 - 00:14.27] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -13.7 dBFS | C (wide) | conf 0.82
+                  -> Percussive low-mid chest impact at 167 Hz (46ms attack, 54ms decay, center, wide stereo, -13.7 dBFS)
+                     [Drum-body transient (167Hz), percussive=0.42, crest=11.0dB]
+[00:14.15 - 00:14.55] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -13.2 dBFS | C (wide) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 914 Hz (0.39s, center, wide stereo, -13.2 dBFS)
+                     [Mid-band textured friction (centroid 914Hz, flatness 0.74)]
+[00:14.25 - 00:14.57] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -13.2 dBFS | C (wide) | conf 0.86
+                  -> Heavy sub-bass impact centered at 68 Hz with 47ms attack and 0.17s boom tail (center, wide stereo, -13.2 dBFS)
+                     [Sub-band dominant (68Hz), fast 47ms attack, crest 11.5dB]
+[00:14.26 - 00:14.56] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -11.3 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 154 Hz (36ms attack, 248ms decay, center, wide stereo, -11.3 dBFS)
+                     [Drum-body transient (154Hz), percussive=0.25, crest=12.0dB]
+[00:14.53 - 00:14.76] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -1.7 dBFS | C (wide) | conf 0.74
+                  -> Aerodynamic rush peaking at 1544 Hz (22ms swell, 0.23s, center, wide stereo, -1.7 dBFS)
+                     [Swell attack 22ms, centroid 1544Hz (steady), pan=static]
+[00:14.55 - 00:14.78] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -8.6 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 150 Hz (37ms attack, 159ms decay, center, wide stereo, -8.6 dBFS)
+                     [Drum-body transient (150Hz), percussive=0.20, crest=10.3dB]
+[00:14.56 - 00:15.20] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -8.2 dBFS | C (wide) | conf 0.86
+                  -> Heavy sub-bass impact centered at 68 Hz with 26ms attack and 0.48s boom tail (center, wide stereo, -8.2 dBFS)
+                     [Sub-band dominant (68Hz), fast 26ms attack, crest 10.7dB]
+[00:14.78 - 00:15.19] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -7.3 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 146 Hz (5ms attack, 338ms decay, center, wide stereo, -7.3 dBFS)
+                     [Drum-body transient (146Hz), percussive=0.22, crest=14.4dB]
+[00:15.05 - 00:15.54] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -2.6 dBFS | C (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 1257 Hz (9ms swell, 0.49s, center, wide stereo, -2.6 dBFS)
+                     [Swell attack 9ms, centroid 1257Hz (arch), pan=static]
+[00:15.19 - 00:15.41] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -5.0 dBFS | C (wide) | conf 0.80
+                  -> Percussive low-mid chest impact at 156 Hz (19ms attack, 177ms decay, center, wide stereo, -5.0 dBFS)
+                     [Drum-body transient (156Hz), percussive=0.34, crest=12.5dB]
+[00:15.20 - 00:15.36] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -7.1 dBFS | C (wide) | conf 0.86
+                  -> Heavy sub-bass impact centered at 69 Hz with 22ms attack and 0.09s boom tail (center, wide stereo, -7.1 dBFS)
+                     [Sub-band dominant (69Hz), fast 22ms attack, crest 9.9dB]
+[00:15.36 - 00:15.78] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -6.5 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 62 Hz with 19ms attack and 0.38s boom tail (center, wide stereo, -6.5 dBFS)
+                     [Sub-band dominant (62Hz), fast 19ms attack, crest 12.0dB]
+[00:15.42 - 00:15.62] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -15.2 dBFS | C (wide) | conf 0.75
+                  -> Percussive low-mid chest impact at 156 Hz (10ms attack, 176ms decay, center, wide stereo, -15.2 dBFS)
+                     [Drum-body transient (156Hz), percussive=0.05, crest=11.0dB]
+[00:15.53 - 00:15.64] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -14.1 dBFS | C (wide) | conf 0.93
+                  -> Abrupt -11.9 dB loudness vacuum dropping to -22.4 dBFS for 0.11s (center, wide stereo)
+                     [Sudden envelope drop of 11.9 dB within <=250ms into quiet pocket]
+[00:15.56 - 00:15.82] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -8.2 dBFS | C (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 164 Hz (21ms attack, 136ms decay, center, wide stereo, -8.2 dBFS)
+                     [Drum-body transient (164Hz), percussive=0.29, crest=12.2dB]
+[00:15.77 - 00:16.00] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -5.4 dBFS | C (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 1159 Hz (10ms swell, 0.23s, center, wide stereo, -5.4 dBFS)
+                     [Swell attack 10ms, centroid 1159Hz (arch), pan=static]
+[00:15.78 - 00:16.11] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -9.5 dBFS | C (wide) | conf 0.89
+                  -> Heavy sub-bass impact centered at 58 Hz with 16ms attack and 0.30s boom tail (center, wide stereo, -9.5 dBFS)
+                     [Sub-band dominant (58Hz), fast 16ms attack, crest 9.0dB]
+[00:15.83 - 00:16.03] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -11.1 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 148 Hz (9ms attack, 141ms decay, center, wide stereo, -11.1 dBFS)
+                     [Drum-body transient (148Hz), percussive=0.20, crest=9.8dB]
+[00:16.03 - 00:16.14] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -12.8 dBFS | C (wide) | conf 0.77
+                  -> Percussive low-mid chest impact at 156 Hz (20ms attack, 83ms decay, center, wide stereo, -12.8 dBFS)
+                     [Drum-body transient (156Hz), percussive=0.17, crest=8.9dB]
+[00:16.07 - 00:16.31] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -9.1 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 59 Hz with 60ms attack and 0.06s boom tail (center, wide stereo, -9.1 dBFS)
+                     [Sub-band dominant (59Hz), fast 60ms attack, crest 7.0dB]
+[00:16.11 - 00:16.39] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -2.5 dBFS | C (wide) | conf 0.80
+                  -> Aerodynamic rush peaking at 1410 Hz (80ms swell, 0.29s, center, wide stereo, -2.5 dBFS)
+                     [Swell attack 80ms, centroid 1410Hz (arch), pan=static]
+[00:16.13 - 00:16.27] [IMPACT ] "BAM!" | Punchy Drum / Heavy Thud | -4.6 dBFS | C (stereo) | conf 0.79
+                  -> Percussive low-mid chest impact at 156 Hz (10ms attack, 5ms decay, center, moderate stereo, -4.6 dBFS)
+                     [Drum-body transient (156Hz), percussive=0.30, crest=12.9dB]
+[00:16.20 - 00:16.43] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -4.6 dBFS | C (wide) | conf 0.79
+                  -> Percussive low-mid chest impact at 155 Hz (10ms attack, 165ms decay, center, wide stereo, -4.6 dBFS)
+                     [Drum-body transient (155Hz), percussive=0.26, crest=11.2dB]
+[00:16.32 - 00:16.44] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -9.5 dBFS | C (wide) | conf 0.86
+                  -> Heavy sub-bass impact centered at 69 Hz with 56ms attack and 0.06s boom tail (center, wide stereo, -9.5 dBFS)
+                     [Sub-band dominant (69Hz), fast 56ms attack, crest 7.4dB]
+[00:16.39 - 00:16.76] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -16.9 dBFS | R->L (stereo) | conf 0.98
+                  -> Abrupt -110.8 dB loudness vacuum dropping to -41.0 dBFS for 0.36s (panning R->L, moderate stereo)
+                     [Sudden envelope drop of 110.8 dB within <=250ms into quiet pocket]
+[00:16.70 - 00:17.05] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -5.2 dBFS | C (stereo) | conf 0.89
+                  -> Heavy sub-bass impact centered at 56 Hz with 39ms attack and 0.25s boom tail (center, moderate stereo, -5.2 dBFS)
+                     [Sub-band dominant (56Hz), fast 39ms attack, crest 8.2dB]
+[00:16.96 - 00:17.34] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -21.1 dBFS | C (stereo) | conf 0.74
+                  -> Percussive low-mid chest impact at 123 Hz (22ms attack, 357ms decay, center, moderate stereo, -21.1 dBFS)
+                     [Drum-body transient (123Hz), percussive=0.00, crest=11.8dB]
+[00:17.02 - 00:17.27] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -5.5 dBFS | C (stereo) | conf 0.90
+                  -> Heavy sub-bass impact centered at 50 Hz with 38ms attack and 0.20s boom tail (center, moderate stereo, -5.5 dBFS)
+                     [Sub-band dominant (50Hz), fast 38ms attack, crest 8.3dB]
+[00:17.27 - 00:17.75] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -9.7 dBFS | C (stereo) | conf 0.90
+                  -> Heavy sub-bass impact centered at 53 Hz with 26ms attack and 0.44s boom tail (center, moderate stereo, -9.7 dBFS)
+                     [Sub-band dominant (53Hz), fast 26ms attack, crest 10.0dB]
+[00:17.35 - 00:17.60] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -29.2 dBFS | C (stereo) | conf 0.74
+                  -> Percussive low-mid chest impact at 114 Hz (30ms attack, 191ms decay, center, moderate stereo, -29.2 dBFS)
+                     [Drum-body transient (114Hz), percussive=0.00, crest=8.5dB]
+[00:17.60 - 00:17.83] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -34.2 dBFS | C (stereo) | conf 0.74
+                  -> Percussive low-mid chest impact at 118 Hz (18ms attack, 150ms decay, center, moderate stereo, -34.2 dBFS)
+                     [Drum-body transient (118Hz), percussive=0.00, crest=7.9dB]
+[00:17.76 - 00:18.22] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -17.1 dBFS | C (stereo) | conf 0.90
+                  -> Heavy sub-bass impact centered at 51 Hz with 14ms attack and 0.44s boom tail (center, moderate stereo, -17.1 dBFS)
+                     [Sub-band dominant (51Hz), fast 14ms attack, crest 10.0dB]
+[00:17.99 - 00:18.65] [IMPACT ] "DOOOM" | Deep War Drum / Sub Boom | -35.2 dBFS | C (wide) | conf 0.74
+                  -> Percussive low-mid chest impact at 119 Hz (22ms attack, 627ms decay, center, wide stereo, -35.2 dBFS)
+                     [Drum-body transient (119Hz), percussive=0.00, crest=13.4dB]
+[00:18.21 - 00:18.50] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -22.8 dBFS | C (wide) | conf 0.89
+                  -> Heavy sub-bass impact centered at 55 Hz with 16ms attack and 0.25s boom tail (center, wide stereo, -22.8 dBFS)
+                     [Sub-band dominant (55Hz), fast 16ms attack, crest 8.6dB]
+[00:18.50 - 00:19.47] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -21.2 dBFS | C (wide) | conf 0.90
+                  -> Heavy sub-bass impact centered at 51 Hz with 14ms attack and 0.94s boom tail (center, wide stereo, -21.2 dBFS)
+                     [Sub-band dominant (51Hz), fast 14ms attack, crest 12.5dB]
+[00:20.05 - 00:20.51] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -6.9 dBFS | C (wide) | conf 0.87
+                  -> Heavy sub-bass impact centered at 64 Hz with 14ms attack and 0.29s boom tail (center, wide stereo, -6.9 dBFS)
+                     [Sub-band dominant (64Hz), fast 14ms attack, crest 11.5dB]
+[00:20.05 - 00:20.75] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -6.8 dBFS | C (wide) | conf 0.78
+                  -> Percussive low-mid chest impact at 162 Hz (8ms attack, 610ms decay, center, wide stereo, -6.8 dBFS)
+                     [Drum-body transient (162Hz), percussive=0.20, crest=14.5dB]
+[00:20.50 - 00:20.73] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -14.3 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 60 Hz with 28ms attack and 0.18s boom tail (center, wide stereo, -14.3 dBFS)
+                     [Sub-band dominant (60Hz), fast 28ms attack, crest 10.1dB]
+[00:20.67 - 00:21.63] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -19.1 dBFS | C (wide) | conf 0.88
+                  -> Heavy sub-bass impact centered at 58 Hz with 68ms attack and 0.88s boom tail (center, wide stereo, -19.1 dBFS)
+                     [Sub-band dominant (58Hz), fast 68ms attack, crest 13.5dB]
+[00:20.79 - 00:23.48] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -20.8 dBFS | C (wide) | conf 0.98
+                  -> Abrupt -101.6 dB loudness vacuum dropping to -37.3 dBFS for 2.69s (center, wide stereo)
+                     [Sudden envelope drop of 101.6 dB within <=250ms into quiet pocket]
+[00:23.40 - 00:24.78] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -21.4 dBFS | C (stereo) | conf 0.90
+                  -> Heavy sub-bass impact centered at 53 Hz with 26ms attack and 1.27s boom tail (center, moderate stereo, -21.4 dBFS)
+                     [Sub-band dominant (53Hz), fast 26ms attack, crest 10.9dB]
+[00:23.50 - 00:24.02] [TEXTURE] "hummmm-mmmm" | Low Sub Drone / Furnace Hum | -21.2 dBFS | C (stereo) | conf 0.82
+                  -> Deep sustained sub-bass drone / furnace rumble at 158 Hz (0.52s, center, moderate stereo, -29.2 dBFS)
+                     [Sustained low-frequency bed (sub+body=100%, centroid 158Hz)]
+----------------------------------------------------------------------------------------------
+LAYER BREAKDOWN SUMMARY
+----------------------------------------------------------------------------------------------
+  [SUB    ] :  28 event(s)
+  [IMPACT ] :  39 event(s)
+  [STEEL  ] :   5 event(s)
+  [SWOOSH ] :  12 event(s)
+  [TONAL  ] :   8 event(s)
+  [TEXTURE] :   4 event(s)
+  [VACUUM ] :  12 event(s)
+==============================================================================================

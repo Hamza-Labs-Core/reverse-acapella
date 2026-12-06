@@ -1,0 +1,184 @@
+1
+00:00:00,021 --> 00:00:00,309
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -25.5 dBFS)
+
+2
+00:00:00,021 --> 00:00:00,277
+[STEEL] "CLANG-riiiing" — Metallic Anvil / Sword Clang
+(C (stereo), -3.0 dBFS)
+
+3
+00:00:00,021 --> 00:00:00,299
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (stereo), -3.1 dBFS)
+
+4
+00:00:00,224 --> 00:00:01,995
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -29.6 dBFS)
+
+5
+00:00:00,245 --> 00:00:02,027
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (stereo), -7.6 dBFS)
+
+6
+00:00:00,288 --> 00:00:00,448
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -27.5 dBFS)
+
+7
+00:00:00,437 --> 00:00:00,557
+[IMPACT] "BAM!" — Punchy Drum / Heavy Thud
+(C (stereo), -29.2 dBFS)
+
+8
+00:00:00,555 --> 00:00:01,995
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -30.5 dBFS)
+
+9
+00:00:00,992 --> 00:00:01,120
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (wide), -15.9 dBFS)
+
+10
+00:00:01,248 --> 00:00:01,376
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (stereo), -15.6 dBFS)
+
+11
+00:00:01,963 --> 00:00:02,261
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -25.4 dBFS)
+
+12
+00:00:01,984 --> 00:00:02,240
+[STEEL] "CLANG-riiiing" — Metallic Anvil / Sword Clang
+(C (stereo), -3.1 dBFS)
+
+13
+00:00:01,984 --> 00:00:02,251
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (stereo), -3.9 dBFS)
+
+14
+00:00:02,005 --> 00:00:02,251
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (stereo), -0.6 dBFS)
+
+15
+00:00:02,133 --> 00:00:03,573
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (stereo), -10.9 dBFS)
+
+16
+00:00:02,251 --> 00:00:02,432
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -26.9 dBFS)
+
+17
+00:00:02,315 --> 00:00:03,541
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -29.8 dBFS)
+
+18
+00:00:02,347 --> 00:00:02,709
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (stereo), -19.6 dBFS)
+
+19
+00:00:02,389 --> 00:00:02,549
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -28.3 dBFS)
+
+20
+00:00:02,549 --> 00:00:03,157
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -27.8 dBFS)
+
+21
+00:00:03,083 --> 00:00:03,203
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (stereo), -21.4 dBFS)
+
+22
+00:00:03,520 --> 00:00:03,776
+[STEEL] "CLANG-riiiing" — Metallic Anvil / Sword Clang
+(C (stereo), -3.6 dBFS)
+
+23
+00:00:03,520 --> 00:00:03,797
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (stereo), -2.9 dBFS)
+
+24
+00:00:03,531 --> 00:00:03,776
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -26.2 dBFS)
+
+25
+00:00:03,541 --> 00:00:03,797
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (stereo), -0.4 dBFS)
+
+26
+00:00:03,680 --> 00:00:05,067
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (stereo), -12.1 dBFS)
+
+27
+00:00:03,787 --> 00:00:03,957
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -26.4 dBFS)
+
+28
+00:00:03,883 --> 00:00:04,277
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (stereo), -20.4 dBFS)
+
+29
+00:00:03,947 --> 00:00:05,045
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -28.9 dBFS)
+
+30
+00:00:04,917 --> 00:00:05,037
+[STEEL] "crackle-pop!" — Crackling Fire / Embers
+(C (wide), -15.9 dBFS)
+
+31
+00:00:05,024 --> 00:00:05,237
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -25.8 dBFS)
+
+32
+00:00:05,024 --> 00:00:05,280
+[STEEL] "CLANG-riiiing" — Metallic Anvil / Sword Clang
+(C (stereo), -3.1 dBFS)
+
+33
+00:00:05,024 --> 00:00:05,291
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (stereo), -3.6 dBFS)
+
+34
+00:00:05,045 --> 00:00:05,291
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (stereo), -0.5 dBFS)
+
+35
+00:00:05,237 --> 00:00:05,472
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -26.2 dBFS)
+
+36
+00:00:05,440 --> 00:00:05,589
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -29.5 dBFS)
+
+37
+00:00:05,589 --> 00:00:05,995
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -28.9 dBFS)

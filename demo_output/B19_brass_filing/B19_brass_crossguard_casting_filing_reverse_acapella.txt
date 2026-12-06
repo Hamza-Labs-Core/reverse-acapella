@@ -1,0 +1,120 @@
+==============================================================================================
+REVERSE ACAPELLA — SOUND-BY-SOUND TEXT TRANSCRIPTION
+==============================================================================================
+Source      : B19_brass_crossguard_casting_filing.mp4 (VIDEO+AUDIO)
+Path        : F:\Code\HamzaLabs\Movie\01_Video_Scenes\02_Forge_B_Roll_Variations\B19_brass_crossguard_casting_filing.mp4
+Duration    : 3.92s  |  Input SR: 48000 Hz (2ch, aac)
+Loudness    : Peak -7.4 dBFS  |  RMS -33.4 dBFS  |  Events: 33
+Band Energy : sub_impact=24.0%  drum_body=3.3%  mid_voice_wood=44.7%  metal_presence=25.6%  air_friction=2.6%
+----------------------------------------------------------------------------------------------
+TIMELINE (overlapping layers are listed separately at their exact onset times)
+----------------------------------------------------------------------------------------------
+[00:00.00 - 00:01.37] [TEXTURE] "crackle-pop" | Crackling Fire / Embers | -16.2 dBFS | C (mono) | conf 0.86
+                  -> Warm hearth/fire bed with crisp high-band ember crackles (centroid 3450 Hz, crackle index 0.58, 1.37s, center, focused mono, -33.3 dBFS)
+                     [Sustained low-mid warmth + impulsive high crackles (crackle_index=0.58)]
+[00:00.44 - 00:00.67] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -29.2 dBFS | C (mono) | conf 0.89
+                  -> Heavy sub-bass impact centered at 57 Hz with 27ms attack and 0.21s boom tail (center, focused mono, -29.2 dBFS)
+                     [Sub-band dominant (57Hz), fast 27ms attack, crest 9.3dB]
+[00:00.62 - 00:01.07] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -20.8 dBFS | C (mono) | conf 0.74
+                  -> Aerodynamic rush peaking at 3241 Hz (94ms swell, 0.45s, center, focused mono, -20.8 dBFS)
+                     [Swell attack 94ms, centroid 3241Hz (steady), pan=static]
+[00:00.63 - 00:01.07] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -23.7 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1017 Hz (0.44s, center, focused mono, -23.7 dBFS)
+                     [Mid-band textured friction (centroid 1017Hz, flatness 0.65)]
+[00:00.67 - 00:00.95] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -29.5 dBFS | C (mono) | conf 0.89
+                  -> Heavy sub-bass impact centered at 54 Hz with 59ms attack and 0.18s boom tail (center, focused mono, -29.5 dBFS)
+                     [Sub-band dominant (54Hz), fast 59ms attack, crest 9.3dB]
+[00:00.95 - 00:01.15] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -32.6 dBFS | C (mono) | conf 0.91
+                  -> Heavy sub-bass impact centered at 49 Hz with 13ms attack and 0.11s boom tail (center, focused mono, -32.6 dBFS)
+                     [Sub-band dominant (49Hz), fast 13ms attack, crest 7.4dB]
+[00:01.06 - 00:01.43] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -20.0 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1054 Hz (0.37s, center, focused mono, -20.0 dBFS)
+                     [Mid-band textured friction (centroid 1054Hz, flatness 0.68)]
+[00:01.09 - 00:01.40] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -16.2 dBFS | C (mono) | conf 0.74
+                  -> Aerodynamic rush peaking at 3482 Hz (140ms swell, 0.31s, center, focused mono, -16.2 dBFS)
+                     [Swell attack 140ms, centroid 3482Hz (steady), pan=static]
+[00:01.14 - 00:01.76] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -28.0 dBFS | C (mono) | conf 0.89
+                  -> Heavy sub-bass impact centered at 56 Hz with 46ms attack and 0.55s boom tail (center, focused mono, -28.0 dBFS)
+                     [Sub-band dominant (56Hz), fast 46ms attack, crest 12.5dB]
+[00:01.38 - 00:01.57] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -27.2 dBFS | C (mono) | conf 0.98
+                  -> Abrupt -17.6 dB loudness vacuum dropping to -40.0 dBFS for 0.19s (center, focused mono)
+                     [Sudden envelope drop of 17.6 dB within <=250ms into quiet pocket]
+[00:01.53 - 00:01.65] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -14.6 dBFS | C (stereo) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.37 kHz (0.13s, center, moderate stereo, -14.6 dBFS)
+                     [Noisy high transient (flatness 0.90, centroid 4370Hz)]
+[00:01.58 - 00:02.13] [TEXTURE] "crackle-pop" | Crackling Fire / Embers | -8.1 dBFS | C (mono) | conf 0.92
+                  -> Warm hearth/fire bed with crisp high-band ember crackles (centroid 3995 Hz, crackle index 1.00, 0.55s, center, focused mono, -31.9 dBFS)
+                     [Sustained low-mid warmth + impulsive high crackles (crackle_index=1.00)]
+[00:01.65 - 00:01.77] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -19.1 dBFS | C (mono) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.50 kHz (3ms attack, 79ms decay, center, focused mono, -19.1 dBFS)
+                     [Short presence transient at 3499Hz, crest 20.5dB]
+[00:01.75 - 00:02.07] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -32.3 dBFS | C (mono) | conf 0.90
+                  -> Heavy sub-bass impact centered at 53 Hz with 24ms attack and 0.28s boom tail (center, focused mono, -32.3 dBFS)
+                     [Sub-band dominant (53Hz), fast 24ms attack, crest 8.4dB]
+[00:01.81 - 00:02.17] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -16.8 dBFS | C (mono) | conf 0.74
+                  -> Aerodynamic rush peaking at 3471 Hz (172ms swell, 0.35s, center, focused mono, -16.8 dBFS)
+                     [Swell attack 172ms, centroid 3471Hz (steady), pan=static]
+[00:01.90 - 00:02.17] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -20.3 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1068 Hz (0.27s, center, focused mono, -20.3 dBFS)
+                     [Mid-band textured friction (centroid 1068Hz, flatness 0.66)]
+[00:02.07 - 00:02.27] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -30.3 dBFS | C (mono) | conf 0.90
+                  -> Heavy sub-bass impact centered at 53 Hz with 12ms attack and 0.13s boom tail (center, focused mono, -30.3 dBFS)
+                     [Sub-band dominant (53Hz), fast 12ms attack, crest 9.8dB]
+[00:02.14 - 00:02.51] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -21.6 dBFS | C (stereo) | conf 0.97
+                  -> Abrupt -15.4 dB loudness vacuum dropping to -38.5 dBFS for 0.36s (center, moderate stereo)
+                     [Sudden envelope drop of 15.4 dB within <=250ms into quiet pocket]
+[00:02.26 - 00:02.60] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -30.6 dBFS | C (mono) | conf 0.89
+                  -> Heavy sub-bass impact centered at 54 Hz with 12ms attack and 0.30s boom tail (center, focused mono, -30.6 dBFS)
+                     [Sub-band dominant (54Hz), fast 12ms attack, crest 9.1dB]
+[00:02.28 - 00:02.66] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -18.1 dBFS | C (mono) | conf 0.80
+                  -> Aerodynamic rush peaking at 3470 Hz (8ms swell, 0.37s, center, focused mono, -18.1 dBFS)
+                     [Swell attack 8ms, centroid 3470Hz (arch), pan=static]
+[00:02.47 - 00:02.60] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -21.0 dBFS | C (mono) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.40 kHz (4ms attack, 78ms decay, center, focused mono, -21.0 dBFS)
+                     [Short presence transient at 3403Hz, crest 20.4dB]
+[00:02.52 - 00:03.90] [TEXTURE] "crackle-pop" | Crackling Fire / Embers | -16.0 dBFS | C (mono) | conf 0.83
+                  -> Warm hearth/fire bed with crisp high-band ember crackles (centroid 3610 Hz, crackle index 0.43, 1.39s, center, focused mono, -32.8 dBFS)
+                     [Sustained low-mid warmth + impulsive high crackles (crackle_index=0.43)]
+[00:02.60 - 00:03.11] [SUB    ] "THOOOM!" | Deep War Drum / Sub Boom | -29.2 dBFS | C (mono) | conf 0.89
+                  -> Heavy sub-bass impact centered at 57 Hz with 46ms attack and 0.22s boom tail (center, focused mono, -29.2 dBFS)
+                     [Sub-band dominant (57Hz), fast 46ms attack, crest 9.9dB]
+[00:02.85 - 00:03.16] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -16.7 dBFS | C (mono) | conf 0.74
+                  -> Aerodynamic rush peaking at 3417 Hz (179ms swell, 0.31s, center, focused mono, -16.7 dBFS)
+                     [Swell attack 179ms, centroid 3417Hz (steady), pan=static]
+[00:02.85 - 00:03.17] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -20.8 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1023 Hz (0.32s, center, focused mono, -20.8 dBFS)
+                     [Mid-band textured friction (centroid 1023Hz, flatness 0.65)]
+[00:03.11 - 00:03.39] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -30.4 dBFS | C (mono) | conf 0.91
+                  -> Heavy sub-bass impact centered at 48 Hz with 36ms attack and 0.23s boom tail (center, focused mono, -30.4 dBFS)
+                     [Sub-band dominant (48Hz), fast 36ms attack, crest 8.9dB]
+[00:03.15 - 00:03.46] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -22.1 dBFS | C (mono) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.67 kHz (105ms attack, 122ms decay, center, focused mono, -22.1 dBFS)
+                     [Short presence transient at 3666Hz, crest 16.0dB]
+[00:03.17 - 00:03.51] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -21.6 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1076 Hz (0.34s, center, focused mono, -21.6 dBFS)
+                     [Mid-band textured friction (centroid 1076Hz, flatness 0.68)]
+[00:03.39 - 00:03.90] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -30.7 dBFS | C (mono) | conf 0.90
+                  -> Heavy sub-bass impact centered at 53 Hz with 11ms attack and 0.31s boom tail (center, focused mono, -30.7 dBFS)
+                     [Sub-band dominant (53Hz), fast 11ms attack, crest 10.3dB]
+[00:03.45 - 00:03.75] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -16.0 dBFS | C (mono) | conf 0.80
+                  -> Aerodynamic rush peaking at 3679 Hz (130ms swell, 0.31s, center, focused mono, -16.0 dBFS)
+                     [Swell attack 130ms, centroid 3679Hz (arch), pan=static]
+[00:03.47 - 00:03.75] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -20.3 dBFS | C (mono) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1143 Hz (0.29s, center, focused mono, -20.3 dBFS)
+                     [Mid-band textured friction (centroid 1143Hz, flatness 0.68)]
+[00:03.70 - 00:03.82] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -25.0 dBFS | C (mono) | conf 0.95
+                  -> Abrupt -13.4 dB loudness vacuum dropping to -36.8 dBFS for 0.12s (center, focused mono)
+                     [Sudden envelope drop of 13.4 dB within <=250ms into quiet pocket]
+[00:03.73 - 00:03.90] [STEEL  ] "tink!" | Sharp Brass / Chisel Tap | -26.7 dBFS | C (mono) | conf 0.82
+                  -> Crisp metallic tap/clink centered at 3.72 kHz (61ms attack, 84ms decay, center, focused mono, -26.7 dBFS)
+                     [Short presence transient at 3719Hz, crest 14.6dB]
+----------------------------------------------------------------------------------------------
+LAYER BREAKDOWN SUMMARY
+----------------------------------------------------------------------------------------------
+  [SUB    ] :  10 event(s)
+  [STEEL  ] :   5 event(s)
+  [SWOOSH ] :   6 event(s)
+  [TONAL  ] :   6 event(s)
+  [TEXTURE] :   3 event(s)
+  [VACUUM ] :   3 event(s)
+==============================================================================================

@@ -1,0 +1,539 @@
+1
+00:00:03,307 --> 00:00:04,011
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -1.8 dBFS)
+
+2
+00:00:03,307 --> 00:00:03,659
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -3.4 dBFS)
+
+3
+00:00:03,659 --> 00:00:04,160
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -12.6 dBFS)
+
+4
+00:00:04,011 --> 00:00:04,384
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -8.9 dBFS)
+
+5
+00:00:04,149 --> 00:00:04,683
+[IMPACT] "DOOOM" — Deep War Drum / Sub Boom
+(R->L (wide), -21.3 dBFS)
+
+6
+00:00:04,395 --> 00:00:04,704
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(R->L (wide), -13.2 dBFS)
+
+7
+00:00:04,693 --> 00:00:04,928
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(L->R (wide), -14.6 dBFS)
+
+8
+00:00:04,907 --> 00:00:05,237
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -19.2 dBFS)
+
+9
+00:00:05,013 --> 00:00:05,301
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(R->L (wide), -26.3 dBFS)
+
+10
+00:00:05,227 --> 00:00:05,952
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(L->R (wide), -15.4 dBFS)
+
+11
+00:00:05,312 --> 00:00:05,472
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -27.8 dBFS)
+
+12
+00:00:05,419 --> 00:00:05,539
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(R->L (wide), -23.6 dBFS)
+
+13
+00:00:05,461 --> 00:00:05,632
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -34.4 dBFS)
+
+14
+00:00:05,643 --> 00:00:05,792
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(L (wide), -33.0 dBFS)
+
+15
+00:00:05,803 --> 00:00:05,923
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(R->L (wide), -33.9 dBFS)
+
+16
+00:00:05,909 --> 00:00:06,368
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(R->L (wide), -33.8 dBFS)
+
+17
+00:00:06,336 --> 00:00:06,699
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -49.3 dBFS)
+
+18
+00:00:06,997 --> 00:00:07,467
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (mono), -38.2 dBFS)
+
+19
+00:00:07,445 --> 00:00:07,637
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (mono), -10.8 dBFS)
+
+20
+00:00:07,648 --> 00:00:08,128
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (mono), -17.9 dBFS)
+
+21
+00:00:07,701 --> 00:00:08,608
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (mono), -19.3 dBFS)
+
+22
+00:00:08,576 --> 00:00:09,109
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (mono), -3.7 dBFS)
+
+23
+00:00:08,576 --> 00:00:08,971
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (mono), -6.2 dBFS)
+
+24
+00:00:08,576 --> 00:00:08,800
+[SWOOSH] "WHOOOOM-shhh" — Deep Cinema Bass Whoosh
+(C (mono), -1.3 dBFS)
+
+25
+00:00:08,864 --> 00:00:10,635
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -4.3 dBFS)
+
+26
+00:00:10,080 --> 00:00:10,539
+[SWOOSH] "whuuu-SHHHH!" — Cinematic Riser / Tension Swell
+(C (wide), -10.2 dBFS)
+
+27
+00:00:10,123 --> 00:00:10,432
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -20.0 dBFS)
+
+28
+00:00:10,432 --> 00:00:10,552
+[IMPACT] "BAM!" — Punchy Drum / Heavy Thud
+(C (wide), -18.6 dBFS)
+
+29
+00:00:10,549 --> 00:00:10,869
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -8.4 dBFS)
+
+30
+00:00:10,549 --> 00:00:11,061
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (wide), -10.0 dBFS)
+
+31
+00:00:10,645 --> 00:00:11,701
+[TEXTURE] "whoooosh-hummm" — Wind / Atmospheric Drone
+(C (wide), -3.0 dBFS)
+
+32
+00:00:10,667 --> 00:00:11,072
+[STEEL] "tink!" — Sharp Brass / Chisel Tap
+(C (wide), -8.3 dBFS)
+
+33
+00:00:10,859 --> 00:00:11,061
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -18.6 dBFS)
+
+34
+00:00:10,944 --> 00:00:11,083
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -15.6 dBFS)
+
+35
+00:00:11,019 --> 00:00:11,275
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(L (wide), -6.9 dBFS)
+
+36
+00:00:11,061 --> 00:00:11,296
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(L->R (wide), -11.5 dBFS)
+
+37
+00:00:11,061 --> 00:00:11,328
+[STEEL] "tink!" — Sharp Brass / Chisel Tap
+(L->R (wide), -11.9 dBFS)
+
+38
+00:00:11,061 --> 00:00:11,307
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(L->R (wide), -9.6 dBFS)
+
+39
+00:00:11,221 --> 00:00:11,341
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -16.8 dBFS)
+
+40
+00:00:11,264 --> 00:00:11,872
+[SWOOSH] "FWWOOOOSH" — Air Whoosh / Blade Swoosh
+(C (wide), -4.0 dBFS)
+
+41
+00:00:11,296 --> 00:00:11,883
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -8.7 dBFS)
+
+42
+00:00:11,307 --> 00:00:12,043
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (wide), -10.7 dBFS)
+
+43
+00:00:11,712 --> 00:00:12,480
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -13.8 dBFS)
+
+44
+00:00:11,989 --> 00:00:12,235
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -16.6 dBFS)
+
+45
+00:00:12,032 --> 00:00:12,459
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -26.3 dBFS)
+
+46
+00:00:12,032 --> 00:00:12,256
+[STEEL] "tink!" — Sharp Brass / Chisel Tap
+(C (wide), -22.7 dBFS)
+
+47
+00:00:12,043 --> 00:00:12,469
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (wide), -23.5 dBFS)
+
+48
+00:00:12,288 --> 00:00:12,693
+[SWOOSH] "whuuu-SHHHH!" — Cinematic Riser / Tension Swell
+(C (wide), -3.9 dBFS)
+
+49
+00:00:12,459 --> 00:00:12,704
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -10.7 dBFS)
+
+50
+00:00:12,459 --> 00:00:12,704
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (wide), -9.2 dBFS)
+
+51
+00:00:12,491 --> 00:00:13,013
+[TEXTURE] "whoooosh-hummm" — Wind / Atmospheric Drone
+(C (wide), -3.9 dBFS)
+
+52
+00:00:12,683 --> 00:00:12,939
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(L (wide), -10.7 dBFS)
+
+53
+00:00:12,704 --> 00:00:12,949
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(L (wide), -11.5 dBFS)
+
+54
+00:00:12,715 --> 00:00:12,960
+[STEEL] "tink!" — Sharp Brass / Chisel Tap
+(L (wide), -13.0 dBFS)
+
+55
+00:00:12,939 --> 00:00:13,088
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(L->R (wide), -11.9 dBFS)
+
+56
+00:00:12,939 --> 00:00:13,088
+[STEEL] "tink!" — Sharp Brass / Chisel Tap
+(L->R (wide), -12.8 dBFS)
+
+57
+00:00:12,939 --> 00:00:13,088
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(L->R (wide), -8.8 dBFS)
+
+58
+00:00:13,056 --> 00:00:13,408
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -18.1 dBFS)
+
+59
+00:00:13,355 --> 00:00:13,899
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -9.2 dBFS)
+
+60
+00:00:13,355 --> 00:00:13,739
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -10.2 dBFS)
+
+61
+00:00:13,397 --> 00:00:13,707
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -4.7 dBFS)
+
+62
+00:00:13,440 --> 00:00:16,373
+[TEXTURE] "crackle-pop" — Crackling Fire / Embers
+(C (wide), -1.7 dBFS)
+
+63
+00:00:13,728 --> 00:00:13,941
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -18.4 dBFS)
+
+64
+00:00:13,888 --> 00:00:14,112
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -8.8 dBFS)
+
+65
+00:00:13,899 --> 00:00:14,272
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -16.7 dBFS)
+
+66
+00:00:13,941 --> 00:00:14,144
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -14.0 dBFS)
+
+67
+00:00:14,144 --> 00:00:14,272
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -13.7 dBFS)
+
+68
+00:00:14,155 --> 00:00:14,549
+[TONAL] "shhhk-shhhk" — Wood / Metal Rasp / Filing
+(C (wide), -13.2 dBFS)
+
+69
+00:00:14,251 --> 00:00:14,571
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -13.2 dBFS)
+
+70
+00:00:14,261 --> 00:00:14,560
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -11.3 dBFS)
+
+71
+00:00:14,528 --> 00:00:14,763
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -1.7 dBFS)
+
+72
+00:00:14,549 --> 00:00:14,784
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -8.6 dBFS)
+
+73
+00:00:14,560 --> 00:00:15,200
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -8.2 dBFS)
+
+74
+00:00:14,784 --> 00:00:15,189
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -7.3 dBFS)
+
+75
+00:00:15,051 --> 00:00:15,541
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -2.6 dBFS)
+
+76
+00:00:15,189 --> 00:00:15,413
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -5.0 dBFS)
+
+77
+00:00:15,200 --> 00:00:15,360
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -7.1 dBFS)
+
+78
+00:00:15,360 --> 00:00:15,776
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -6.5 dBFS)
+
+79
+00:00:15,424 --> 00:00:15,616
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -15.2 dBFS)
+
+80
+00:00:15,531 --> 00:00:15,651
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -14.1 dBFS)
+
+81
+00:00:15,563 --> 00:00:15,819
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -8.2 dBFS)
+
+82
+00:00:15,765 --> 00:00:16,000
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -5.4 dBFS)
+
+83
+00:00:15,776 --> 00:00:16,107
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -9.5 dBFS)
+
+84
+00:00:15,829 --> 00:00:16,032
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -11.1 dBFS)
+
+85
+00:00:16,032 --> 00:00:16,152
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -12.8 dBFS)
+
+86
+00:00:16,075 --> 00:00:16,309
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -9.1 dBFS)
+
+87
+00:00:16,107 --> 00:00:16,395
+[SWOOSH] "SHWOOOSH!" — Air Whoosh / Blade Swoosh
+(C (wide), -2.5 dBFS)
+
+88
+00:00:16,128 --> 00:00:16,267
+[IMPACT] "BAM!" — Punchy Drum / Heavy Thud
+(C (stereo), -4.6 dBFS)
+
+89
+00:00:16,203 --> 00:00:16,427
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -4.6 dBFS)
+
+90
+00:00:16,320 --> 00:00:16,440
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -9.5 dBFS)
+
+91
+00:00:16,395 --> 00:00:16,757
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(R->L (stereo), -16.9 dBFS)
+
+92
+00:00:16,704 --> 00:00:17,045
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -5.2 dBFS)
+
+93
+00:00:16,960 --> 00:00:17,344
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -21.1 dBFS)
+
+94
+00:00:17,024 --> 00:00:17,269
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (stereo), -5.5 dBFS)
+
+95
+00:00:17,269 --> 00:00:17,749
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -9.7 dBFS)
+
+96
+00:00:17,355 --> 00:00:17,600
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -29.2 dBFS)
+
+97
+00:00:17,600 --> 00:00:17,835
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (stereo), -34.2 dBFS)
+
+98
+00:00:17,760 --> 00:00:18,219
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -17.1 dBFS)
+
+99
+00:00:17,995 --> 00:00:18,645
+[IMPACT] "DOOOM" — Deep War Drum / Sub Boom
+(C (wide), -35.2 dBFS)
+
+100
+00:00:18,208 --> 00:00:18,496
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -22.8 dBFS)
+
+101
+00:00:18,496 --> 00:00:19,467
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -21.2 dBFS)
+
+102
+00:00:20,053 --> 00:00:20,512
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -6.9 dBFS)
+
+103
+00:00:20,053 --> 00:00:20,747
+[IMPACT] "THUMP!" — Punchy Drum / Heavy Thud
+(C (wide), -6.8 dBFS)
+
+104
+00:00:20,501 --> 00:00:20,725
+[SUB] "THOOOM!" — Deep War Drum / Sub Boom
+(C (wide), -14.3 dBFS)
+
+105
+00:00:20,672 --> 00:00:21,632
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (wide), -19.1 dBFS)
+
+106
+00:00:20,789 --> 00:00:23,477
+[VACUUM] "... [vacuum silence]" — Silence / Vacuum Drop
+(C (wide), -20.8 dBFS)
+
+107
+00:00:23,403 --> 00:00:24,779
+[SUB] "BOOOOM" — Deep War Drum / Sub Boom
+(C (stereo), -21.4 dBFS)
+
+108
+00:00:23,499 --> 00:00:24,021
+[TEXTURE] "hummmm-mmmm" — Low Sub Drone / Furnace Hum
+(C (stereo), -21.2 dBFS)

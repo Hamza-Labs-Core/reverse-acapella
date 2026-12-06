@@ -1,0 +1,132 @@
+==============================================================================================
+REVERSE ACAPELLA — SOUND-BY-SOUND TEXT TRANSCRIPTION
+==============================================================================================
+Source      : B15b_damascus_stacked_billet_weld.mp4 (VIDEO+AUDIO)
+Path        : F:\Code\HamzaLabs\Movie\01_Video_Scenes\02_Forge_B_Roll_Variations\B15b_damascus_stacked_billet_weld.mp4
+Duration    : 6.04s  |  Input SR: 48000 Hz (2ch, aac)
+Loudness    : Peak -0.0 dBFS  |  RMS -27.0 dBFS  |  Events: 37
+Band Energy : sub_impact=5.0%  drum_body=5.5%  mid_voice_wood=49.5%  metal_presence=38.6%  air_friction=1.3%
+----------------------------------------------------------------------------------------------
+TIMELINE (overlapping layers are listed separately at their exact onset times)
+----------------------------------------------------------------------------------------------
+[00:00.02 - 00:00.31] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -25.5 dBFS | C (stereo) | conf 0.83
+                  -> Percussive low-mid chest impact at 171 Hz (54ms attack, 195ms decay, center, moderate stereo, -25.5 dBFS)
+                     [Drum-body transient (171Hz), percussive=0.50, crest=11.0dB]
+[00:00.02 - 00:00.28] [STEEL  ] "CLANG-riiiing" | Metallic Anvil / Sword Clang | -3.0 dBFS | C (stereo) | conf 0.87
+                  -> Sharp metallic strike ringing at 3.15 kHz with 0.18s resonant tail (center, moderate stereo, -3.0 dBFS)
+                     [Sharp 29ms metallic transient with ringing partials at 3151Hz (flatness 0.50)]
+[00:00.02 - 00:00.30] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -3.1 dBFS | C (stereo) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1435 Hz (0.28s, center, moderate stereo, -3.1 dBFS)
+                     [Mid-band textured friction (centroid 1435Hz, flatness 0.64)]
+[00:00.22 - 00:01.99] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -29.6 dBFS | C (stereo) | conf 0.89
+                  -> Heavy sub-bass impact centered at 57 Hz with 79ms attack and 1.69s boom tail (center, moderate stereo, -29.6 dBFS)
+                     [Sub-band dominant (57Hz), fast 79ms attack, crest 12.8dB]
+[00:00.25 - 00:02.03] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -7.6 dBFS | C (stereo) | conf 0.98
+                  -> Abrupt -33.5 dB loudness vacuum dropping to -37.5 dBFS for 1.78s (center, moderate stereo)
+                     [Sudden envelope drop of 33.5 dB within <=250ms into quiet pocket]
+[00:00.29 - 00:00.45] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -27.5 dBFS | C (stereo) | conf 0.78
+                  -> Percussive low-mid chest impact at 160 Hz (17ms attack, 124ms decay, center, moderate stereo, -27.5 dBFS)
+                     [Drum-body transient (160Hz), percussive=0.22, crest=10.6dB]
+[00:00.44 - 00:00.55] [IMPACT ] "BAM!" | Punchy Drum / Heavy Thud | -29.2 dBFS | C (stereo) | conf 0.79
+                  -> Percussive low-mid chest impact at 160 Hz (11ms attack, 60ms decay, center, moderate stereo, -29.2 dBFS)
+                     [Drum-body transient (160Hz), percussive=0.27, crest=8.8dB]
+[00:00.55 - 00:01.99] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -30.5 dBFS | C (stereo) | conf 0.85
+                  -> Percussive low-mid chest impact at 174 Hz (13ms attack, 1371ms decay, center, moderate stereo, -30.5 dBFS)
+                     [Drum-body transient (174Hz), percussive=0.63, crest=15.8dB]
+[00:00.99 - 00:01.12] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -15.9 dBFS | C (wide) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.20 kHz (0.13s, center, wide stereo, -15.9 dBFS)
+                     [Noisy high transient (flatness 0.87, centroid 4201Hz)]
+[00:01.25 - 00:01.38] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -15.6 dBFS | C (stereo) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.30 kHz (0.13s, center, moderate stereo, -15.6 dBFS)
+                     [Noisy high transient (flatness 0.91, centroid 4301Hz)]
+[00:01.96 - 00:02.26] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -25.4 dBFS | C (stereo) | conf 0.82
+                  -> Percussive low-mid chest impact at 175 Hz (51ms attack, 188ms decay, center, moderate stereo, -25.4 dBFS)
+                     [Drum-body transient (175Hz), percussive=0.47, crest=10.9dB]
+[00:01.98 - 00:02.24] [STEEL  ] "CLANG-riiiing" | Metallic Anvil / Sword Clang | -3.1 dBFS | C (stereo) | conf 0.87
+                  -> Sharp metallic strike ringing at 3.13 kHz with 0.18s resonant tail (center, moderate stereo, -3.1 dBFS)
+                     [Sharp 22ms metallic transient with ringing partials at 3127Hz (flatness 0.48)]
+[00:01.98 - 00:02.25] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -3.9 dBFS | C (stereo) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1434 Hz (0.27s, center, moderate stereo, -3.9 dBFS)
+                     [Mid-band textured friction (centroid 1434Hz, flatness 0.64)]
+[00:02.01 - 00:02.25] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -0.6 dBFS | C (stereo) | conf 0.74
+                  -> Aerodynamic rush peaking at 2820 Hz (22ms swell, 0.25s, center, moderate stereo, -0.6 dBFS)
+                     [Swell attack 22ms, centroid 2820Hz (steady), pan=static]
+[00:02.13 - 00:03.57] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -10.9 dBFS | C (stereo) | conf 0.98
+                  -> Abrupt -32.9 dB loudness vacuum dropping to -34.6 dBFS for 1.44s (center, moderate stereo)
+                     [Sudden envelope drop of 32.9 dB within <=250ms into quiet pocket]
+[00:02.25 - 00:02.43] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.9 dBFS | C (stereo) | conf 0.80
+                  -> Percussive low-mid chest impact at 166 Hz (19ms attack, 153ms decay, center, moderate stereo, -26.9 dBFS)
+                     [Drum-body transient (166Hz), percussive=0.35, crest=11.0dB]
+[00:02.31 - 00:03.54] [SUB    ] "BOOOOM" | Deep War Drum / Sub Boom | -29.8 dBFS | C (stereo) | conf 0.89
+                  -> Heavy sub-bass impact centered at 57 Hz with 24ms attack and 1.12s boom tail (center, moderate stereo, -29.8 dBFS)
+                     [Sub-band dominant (57Hz), fast 24ms attack, crest 12.6dB]
+[00:02.35 - 00:02.71] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -19.6 dBFS | C (stereo) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.27 kHz (0.36s, center, moderate stereo, -19.6 dBFS)
+                     [Noisy high transient (flatness 0.84, centroid 4268Hz)]
+[00:02.39 - 00:02.55] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -28.3 dBFS | C (stereo) | conf 0.81
+                  -> Percussive low-mid chest impact at 157 Hz (38ms attack, 80ms decay, center, moderate stereo, -28.3 dBFS)
+                     [Drum-body transient (157Hz), percussive=0.39, crest=9.4dB]
+[00:02.55 - 00:03.16] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -27.8 dBFS | C (stereo) | conf 0.81
+                  -> Percussive low-mid chest impact at 170 Hz (13ms attack, 584ms decay, center, moderate stereo, -27.8 dBFS)
+                     [Drum-body transient (170Hz), percussive=0.41, crest=15.6dB]
+[00:03.08 - 00:03.19] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -21.4 dBFS | C (stereo) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.47 kHz (0.11s, center, moderate stereo, -21.4 dBFS)
+                     [Noisy high transient (flatness 0.91, centroid 4468Hz)]
+[00:03.52 - 00:03.78] [STEEL  ] "CLANG-riiiing" | Metallic Anvil / Sword Clang | -3.6 dBFS | C (stereo) | conf 0.87
+                  -> Sharp metallic strike ringing at 3.17 kHz with 0.18s resonant tail (center, moderate stereo, -3.6 dBFS)
+                     [Sharp 29ms metallic transient with ringing partials at 3169Hz (flatness 0.51)]
+[00:03.52 - 00:03.80] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -2.9 dBFS | C (stereo) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1445 Hz (0.28s, center, moderate stereo, -2.9 dBFS)
+                     [Mid-band textured friction (centroid 1445Hz, flatness 0.62)]
+[00:03.53 - 00:03.78] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.2 dBFS | C (stereo) | conf 0.83
+                  -> Percussive low-mid chest impact at 171 Hz (60ms attack, 161ms decay, center, moderate stereo, -26.2 dBFS)
+                     [Drum-body transient (171Hz), percussive=0.48, crest=10.0dB]
+[00:03.54 - 00:03.80] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -0.4 dBFS | C (stereo) | conf 0.74
+                  -> Aerodynamic rush peaking at 2711 Hz (23ms swell, 0.26s, center, moderate stereo, -0.4 dBFS)
+                     [Swell attack 23ms, centroid 2711Hz (steady), pan=static]
+[00:03.68 - 00:05.07] [VACUUM ] "... [vacuum silence]" | Silence / Vacuum Drop | -12.1 dBFS | C (stereo) | conf 0.98
+                  -> Abrupt -33.3 dB loudness vacuum dropping to -35.0 dBFS for 1.39s (center, moderate stereo)
+                     [Sudden envelope drop of 33.3 dB within <=250ms into quiet pocket]
+[00:03.79 - 00:03.96] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.4 dBFS | C (stereo) | conf 0.80
+                  -> Percussive low-mid chest impact at 161 Hz (38ms attack, 128ms decay, center, moderate stereo, -26.4 dBFS)
+                     [Drum-body transient (161Hz), percussive=0.31, crest=11.5dB]
+[00:03.88 - 00:04.28] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -20.4 dBFS | C (stereo) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.23 kHz (0.39s, center, moderate stereo, -20.4 dBFS)
+                     [Noisy high transient (flatness 0.84, centroid 4233Hz)]
+[00:03.95 - 00:05.05] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -28.9 dBFS | C (stereo) | conf 0.82
+                  -> Percussive low-mid chest impact at 168 Hz (11ms attack, 911ms decay, center, moderate stereo, -28.9 dBFS)
+                     [Drum-body transient (168Hz), percussive=0.42, crest=14.3dB]
+[00:04.92 - 00:05.03] [STEEL  ] "crackle-pop!" | Crackling Fire / Embers | -15.9 dBFS | C (wide) | conf 0.76
+                  -> Crisp high-frequency ember crackle/snap around 4.20 kHz (0.12s, center, wide stereo, -15.9 dBFS)
+                     [Noisy high transient (flatness 0.87, centroid 4197Hz)]
+[00:05.02 - 00:05.24] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -25.8 dBFS | C (stereo) | conf 0.83
+                  -> Percussive low-mid chest impact at 175 Hz (49ms attack, 124ms decay, center, moderate stereo, -25.8 dBFS)
+                     [Drum-body transient (175Hz), percussive=0.51, crest=10.1dB]
+[00:05.02 - 00:05.28] [STEEL  ] "CLANG-riiiing" | Metallic Anvil / Sword Clang | -3.1 dBFS | C (stereo) | conf 0.87
+                  -> Sharp metallic strike ringing at 3.16 kHz with 0.18s resonant tail (center, moderate stereo, -3.1 dBFS)
+                     [Sharp 28ms metallic transient with ringing partials at 3162Hz (flatness 0.51)]
+[00:05.02 - 00:05.29] [TONAL  ] "shhhk-shhhk" | Wood / Metal Rasp / Filing | -3.6 dBFS | C (stereo) | conf 0.76
+                  -> Textured mid-range rasp/filing friction around 1439 Hz (0.27s, center, moderate stereo, -3.6 dBFS)
+                     [Mid-band textured friction (centroid 1439Hz, flatness 0.64)]
+[00:05.05 - 00:05.29] [SWOOSH ] "SHWOOOSH!" | Air Whoosh / Blade Swoosh | -0.5 dBFS | C (stereo) | conf 0.80
+                  -> Aerodynamic rush peaking at 3437 Hz (22ms swell, 0.25s, center, moderate stereo, -0.5 dBFS)
+                     [Swell attack 22ms, centroid 3437Hz (rising), pan=static]
+[00:05.24 - 00:05.47] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -26.2 dBFS | C (stereo) | conf 0.77
+                  -> Percussive low-mid chest impact at 157 Hz (15ms attack, 151ms decay, center, moderate stereo, -26.2 dBFS)
+                     [Drum-body transient (157Hz), percussive=0.19, crest=11.8dB]
+[00:05.44 - 00:05.59] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -29.5 dBFS | C (stereo) | conf 0.80
+                  -> Percussive low-mid chest impact at 156 Hz (35ms attack, 102ms decay, center, moderate stereo, -29.5 dBFS)
+                     [Drum-body transient (156Hz), percussive=0.32, crest=8.3dB]
+[00:05.59 - 00:05.99] [IMPACT ] "THUMP!" | Punchy Drum / Heavy Thud | -28.9 dBFS | C (stereo) | conf 0.82
+                  -> Percussive low-mid chest impact at 164 Hz (11ms attack, 377ms decay, center, moderate stereo, -28.9 dBFS)
+                     [Drum-body transient (164Hz), percussive=0.43, crest=13.0dB]
+----------------------------------------------------------------------------------------------
+LAYER BREAKDOWN SUMMARY
+----------------------------------------------------------------------------------------------
+  [SUB    ] :   2 event(s)
+  [IMPACT ] :  15 event(s)
+  [STEEL  ] :  10 event(s)
+  [SWOOSH ] :   3 event(s)
+  [TONAL  ] :   4 event(s)
+  [VACUUM ] :   3 event(s)
+==============================================================================================

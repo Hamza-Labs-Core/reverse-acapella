@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+logs/*.log
+demo_output/**/*.wav
+demo_output/**/*.mp3
+demo_output/**/*.mp4
+demo_output/**/*_trace.log
+.DS_Store
+Thumbs.db
