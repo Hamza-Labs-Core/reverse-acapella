@@ -90,6 +90,8 @@ def format_reverse_acapella_txt(result: AnalysisResult) -> str:
         lines.append(f"                  -> {ev.description}")
         lines.append(f"                     [{ev.acoustic_explanation}]")
 
+    if result.speech is not None:
+        lines.extend(_speech_txt(result))
     lines.append("-" * 94)
     lines.append("LAYER BREAKDOWN SUMMARY")
     lines.append("-" * 94)
@@ -102,6 +104,25 @@ def format_reverse_acapella_txt(result: AnalysisResult) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _speech_txt(result: AnalysisResult) -> List[str]:
+    sp = result.speech
+    out: List[str] = ["-" * 94, f"SPEECH AUDIT ({sp.language}, whisper {sp.model}) : {'OK' if sp.ok else 'ISSUES FOUND'}", "-" * 94]
+    if sp.expected:
+        out.append(f"  Script : {sp.expected}")
+    out.append(f"  Heard  : {sp.transcript}")
+    out.append("  Words  : " + "  ".join(f"{w.text}[{w.start_sec:.2f}-{w.end_sec:.2f} p{w.confidence:.2f}]" for w in sp.words))
+    pauses = "  ".join(
+        f"{p.length_sec:.2f}s at {p.start_sec:.2f}s" + (f" (target {p.target_sec:.2f}s{'' if p.ok else ' ✗'})" if p.target_sec is not None else "")
+        for p in sp.pauses
+    )
+    out.append(f"  Pauses : {pauses or 'none'}")
+    for issue in sp.issues:
+        out.append(f"  ! {issue}")
+    if result.events_in_speech:
+        out.append(f"  ({len(result.events_in_speech)} sound event(s) inside speech set aside: the voice, not effects)")
+    return out
+
+
 def format_events_json(result: AnalysisResult) -> str:
     """Serialize complete machine-readable event list + global spectral/dynamic summary."""
     payload = {
@@ -111,6 +132,9 @@ def format_events_json(result: AnalysisResult) -> str:
         "summary": result.summary,
         "events": [ev.to_dict() for ev in result.events],
     }
+    if result.speech is not None:
+        payload["speech"] = result.speech.to_dict()
+        payload["events_in_speech"] = [ev.to_dict() for ev in result.events_in_speech]
     return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
 
 
@@ -123,6 +147,18 @@ def format_sounds_srt(result: AnalysisResult) -> str:
         line1 = f'[{ev.layer_tag}] "{ev.onomatopoeia}" — {ev.label}'
         line2 = f"({_short_stereo_tag(ev)}, {ev.features.peak_db:.1f} dBFS)"
         blocks.append(f"{idx}\n{t0} --> {t1}\n{line1}\n{line2}\n")
+    if result.speech is not None:
+        idx = len(blocks)
+        for w in result.speech.words:
+            idx += 1
+            flag = " ⚠" if w.confidence < 0.55 else ""
+            blocks.append(f"{idx}\n{_fmt_srt_time(w.start_sec)} --> {_fmt_srt_time(max(w.start_sec + 0.12, w.end_sec))}\n"
+                          f"[SPEECH] {w.text}{flag}\n(p {w.confidence:.2f})\n")
+        for p in result.speech.pauses:
+            idx += 1
+            tgt = f", target {p.target_sec:.2f}s" if p.target_sec is not None else ""
+            blocks.append(f"{idx}\n{_fmt_srt_time(p.start_sec)} --> {_fmt_srt_time(p.start_sec + p.length_sec)}\n"
+                          f"[PAUSE] {p.length_sec:.2f}s{tgt}{'' if p.ok else ' ✗'}\n")
     return "\n".join(blocks)
 
 
@@ -139,6 +175,16 @@ def write_premiere_markers_csv(result: AnalysisResult, csv_path: Path, fps: int 
             dur_tc = _fmt_premiere_tc(ev.duration_sec, fps=fps)
             comment = f"{ev.label} | {ev.acoustic_explanation} | conf={ev.confidence:.2f}"
             writer.writerow([name, ev.description, in_tc, out_tc, dur_tc, "Comment", comment])
+        if result.speech is not None:
+            for p in result.speech.pauses:
+                tgt = f" (target {p.target_sec:.2f}s)" if p.target_sec is not None else ""
+                writer.writerow([f"[PAUSE] {p.length_sec:.2f}s{tgt}", "Pause inside speech",
+                                 _fmt_premiere_tc(p.start_sec, fps=fps), _fmt_premiere_tc(p.start_sec + p.length_sec, fps=fps),
+                                 _fmt_premiere_tc(p.length_sec, fps=fps), "Comment", "ok" if p.ok else "off target"])
+            for w in result.speech.low_confidence:
+                writer.writerow([f"[SPEECH?] {w.text}", "Low-confidence word: check pronunciation",
+                                 _fmt_premiere_tc(w.start_sec, fps=fps), _fmt_premiere_tc(w.end_sec, fps=fps),
+                                 _fmt_premiere_tc(w.end_sec - w.start_sec, fps=fps), "Comment", f"p={w.confidence:.2f}"])
     return csv_path
 
 

@@ -14,6 +14,7 @@ from reverse_acapella.ingest import load_media
 from reverse_acapella.logging_utils import get_logger, trace_stage
 from reverse_acapella.models import AnalysisResult, ClassifiedEvent, LoadedAudio, SeparatedLayers
 from reverse_acapella.separator import separate_layers
+from reverse_acapella.speech import audit_speech
 
 
 def _build_global_summary(
@@ -117,6 +118,27 @@ def analyze_audio(
     )
 
 
+def apply_speech_spans(result: AnalysisResult, spans: List[tuple], share: float = 0.6) -> None:
+    """Set aside sound events that lie mostly (>= `share` of their length) inside speech.
+
+    The heuristic classifier reads a voice as drums, whooshes or fire; those events go to
+    `result.events_in_speech`. Long beds that only overlap the speech in part stay in the timeline.
+    """
+    def overlap(a0: float, a1: float) -> float:
+        return sum(max(0.0, min(a1, b) - max(a0, a)) for a, b in spans)
+    kept: List[ClassifiedEvent] = []
+    for ev in result.events:
+        length = max(1e-6, ev.end_sec - ev.start_sec)
+        (result.events_in_speech if overlap(ev.start_sec, ev.end_sec) / length >= share else kept).append(ev)
+    result.events = kept
+    counts: Dict[str, int] = {}
+    for ev in kept:
+        counts[ev.layer_tag] = counts.get(ev.layer_tag, 0) + 1
+    result.summary["layer_counts"] = counts
+    result.summary["total_events"] = len(kept)
+    result.summary["events_in_speech"] = len(result.events_in_speech)
+
+
 def analyze_file(
     input_path: str | Path,
     out_dir: Optional[str | Path] = None,
@@ -129,8 +151,15 @@ def analyze_file(
     fps: int = 30,
     write_outputs: bool = True,
     verbose: bool = False,
+    speech: Optional[Dict[str, Any]] = None,
 ) -> AnalysisResult:
-    """End-to-end Reverse Acapella file analyzer with tracing and 4-format export."""
+    """End-to-end Reverse Acapella file analyzer with tracing and 4-format export.
+
+    `speech`: keyword arguments for `reverse_acapella.speech.audit_speech` (language, expected, pause_targets,
+    pause_tolerance, min_pause, low_confidence, model, whisper_bin, keep_events). When given, the spoken words
+    are audited, and sound events inside speech are set aside (in `result.events_in_speech`) so a voice is not
+    labelled as a drum or a whoosh, unless keep_events is true.
+    """
     in_path = Path(input_path)
     resolved_out = Path(out_dir) if out_dir is not None else in_path.parent / f"{in_path.stem}_reverse_acapella"
     per_run_log = resolved_out / f"{in_path.stem}_trace.log" if write_outputs else None
@@ -156,6 +185,16 @@ def analyze_file(
             use_demucs=use_demucs,
             logger=log,
         )
+        if speech is not None:
+            opts = dict(speech)
+            keep = bool(opts.pop("keep_events", False))
+            with trace_stage(log, "audit_speech", language=opts.get("language", "ar")) as smeta:
+                audit = audit_speech(loaded.mono_16k, loaded.sr_mono, **opts)
+                result.speech = audit
+                if not keep:
+                    apply_speech_spans(result, audit.speech_spans)
+                smeta["words"] = len(audit.words)
+                smeta["issues"] = len(audit.issues)
         if write_outputs:
             result.output_paths = export_all_formats(result, out_dir=resolved_out, fps=fps, logger=log)
         meta["total_events"] = len(result.events)

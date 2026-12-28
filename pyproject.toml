@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "reverse-acapella"
-version = "1.0.0"
+version = "1.1.0"
 description = "Convert any audio or video file into timestamped individual sounds as text, onomatopoeia, and acoustic profiles."
 requires-python = ">=3.10"
 dependencies = [
@@ -13,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 reverse-acapella = "reverse_acapella.cli:main"
+reverse-acapella-lint = "reverse_acapella.lint_cli:main"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
