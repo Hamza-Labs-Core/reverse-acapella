@@ -19,6 +19,42 @@
   4. `*_premiere_markers.csv` — Adobe Premiere Pro importable marker CSV
 - **Structured File Tracing:** Every stage writes structured timing & diagnostic traces to `logs/reverse_acapella.log` and a per-run `*_trace.log`.
 
+## Speech Audit (generated voices)
+
+AI voices, both text-to-speech and the speech inside AI video clips, make real mistakes: a swallowed word, a
+wrong consonant, an ending cut off when the clip ends, a pause far longer or shorter than a person would leave.
+`--speech` audits the spoken words, fully offline, with [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+(`whisper-cli` on PATH, plus a ggml model given by `--whisper-model` or `$REVERSE_ACAPELLA_WHISPER_MODEL`):
+
+```bash
+python -m reverse_acapella take.mp4 --speech --lang ar \
+  --expect "حَاضِرْ يَا مَامَا… بَسِّ الْفِيدْيُو كْبِيرْ، مَا عَمْ يْرُوحْ." \
+  --pauses 0.35,0.2 --strict
+```
+
+- **Words:** every word with its time and the model's confidence. Low-confidence words are flagged: the model
+  tends to "correct" a mispronounced word to the right one, so low confidence is often the only sign.
+- **Script check:** word-by-word differences from `--expect` (or `--expect-file`), ignoring harakat and spelling
+  variants (أ/ا, ة/ه, ى/ي, Arabic-Indic digits).
+- **Pauses:** every silence of `--min-pause` (0.18 s) or more inside the speech, measured against the clip's own
+  noise floor in the voice band, so room tone does not count as speech. With `--pauses`, each one is compared with
+  its target, within `--pause-tolerance` (0.15 s).
+- **Cut-off ending:** flagged when the speech is still at full level in the last quarter second.
+- **Clean timeline:** sound events lying inside speech are set aside, so a voice is no longer labelled as drums,
+  whooshes or fire (`--keep-speech-events` keeps them). The audit appears in the TXT, JSON (`speech`), SRT
+  (`[SPEECH]` words and `[PAUSE]` lines) and Premiere markers. `--strict` exits with code 1 on any issue.
+
+### Arabic voice-line lint
+
+Lines sent to a voice or video generator must be fully marked. `reverse-acapella-lint` (or
+`python -m reverse_acapella.lint_cli`) rejects a line unless every letter carries its haraka, every shadda has its
+haraka, a long line has pause marks, and the last letter before every pause takes sukun (waqf; tanween fath at a
+stop written ـَا). `--expect` lines with harakat are linted automatically.
+
+```bash
+reverse-acapella-lint "اِسْمُهْ، ابْنُ بَطُّوطَةْ." -f voice_lines.txt
+```
+
 ## Quick Start (CLI)
 
 From `F:\Code\HamzaLabs\Tools\reverse_acapella`:

@@ -38,6 +38,14 @@ python -m reverse_acapella "<input_audio_or_video>" \
 - `--neural`: Enable optional local AudioSet AST neural tag enrichment (if `transformers` + `torch` installed).
 - `--gemini`: Enable optional Gemini multimodal audio tag enrichment (if `GEMINI_API_KEY` set).
 
+### Speech audit (generated voices)
+- `--speech --lang ar --expect "<the line as scripted>" --pauses 0.2,0.5 --strict`: transcribes locally with whisper.cpp
+  (`whisper-cli`, model from `--whisper-model` or `$REVERSE_ACAPELLA_WHISPER_MODEL`) and reports wrong or missing
+  words, low-confidence words (likely mispronounced), every pause with its length against its target, and a cut-off
+  ending. Sound events inside speech are set aside so a voice is not labelled as an effect.
+- Before generating any Arabic voice, lint the lines: `reverse-acapella-lint -f lines.txt` (full harakat, shadda with
+  haraka, pause marks, sukun at every stop).
+
 ## Output Artifacts
 
 Every run writes 5 files into the output directory:

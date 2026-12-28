@@ -16,8 +16,10 @@ from reverse_acapella.models import (
 )
 from reverse_acapella.pipeline import analyze_audio, analyze_file
 from reverse_acapella.separator import BAND_DEFINITIONS, separate_layers
+from reverse_acapella.arabic_lint import lint_line, lint_lines
+from reverse_acapella.speech import SpeechAudit, audit_speech, measure_pauses
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "__version__",
@@ -38,4 +40,9 @@ __all__ = [
     "export_all_formats",
     "analyze_audio",
     "analyze_file",
+    "SpeechAudit",
+    "audit_speech",
+    "measure_pauses",
+    "lint_line",
+    "lint_lines",
 ]

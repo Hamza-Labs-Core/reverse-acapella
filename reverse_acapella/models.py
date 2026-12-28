@@ -149,3 +149,5 @@ class AnalysisResult:
     events: List[ClassifiedEvent]
     summary: Dict[str, Any] = field(default_factory=dict)
     output_paths: Dict[str, Path] = field(default_factory=dict)
+    speech: Optional[Any] = None  # reverse_acapella.speech.SpeechAudit when the speech audit ran
+    events_in_speech: List[ClassifiedEvent] = field(default_factory=list)  # set aside: inside speech
